@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+*.class
+.idea
+.vscode
+.settings
+.classpath
+.project
+bin
+out
+target
