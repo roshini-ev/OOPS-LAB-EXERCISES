@@ -7,7 +7,7 @@ A collection of Java programming experiments and solutions with original testcas
 - **Programming Language:** Java
 - **Java Version:** 21
 - **Docker Support:** Single reusable Java 21 Docker image for all experiments
-- **Total Experiments:** 14
+- **Total Experiments:** 15
 
 ## Experiments Index
 
@@ -27,6 +27,7 @@ A collection of Java programming experiments and solutions with original testcas
 | 12 | JDBC MySQL Student Records Query | [EXPERIMENT 12](./EXPERIMENT-12/README.md) |
 | 13 | JavaFX Media Player | [EXPERIMENT 13](./EXPERIMENT-13/README.md) |
 | 14 | JavaFX Real-Time Weather Data Visualizer | [EXPERIMENT 14](./EXPERIMENT-14/README.md) |
+| 15 | TCP Socket Client-Server & Local IP Address Lookup | [EXPERIMENT 15](./EXPERIMENT-15/README.md) |
 
 ## Running Locally (Java 21)
 
@@ -54,7 +55,7 @@ docker build -t oops-lab-exercises .
 docker run --rm -it oops-lab-exercises EXPERIMENT-1
 ```
 
-Replace `EXPERIMENT-1` with the folder name of the experiment you want to execute (for example, `EXPERIMENT-2` through `EXPERIMENT-14`). If no argument is supplied, the container defaults to `EXPERIMENT-1`.
+Replace `EXPERIMENT-1` with the folder name of the experiment you want to execute (for example, `EXPERIMENT-2` through `EXPERIMENT-15`). If no argument is supplied, the container defaults to `EXPERIMENT-1`.
 
 > **Note:** GUI/external-dependency experiments (`EXPERIMENT-10` Swing GUI, `EXPERIMENT-12` MySQL JDBC, `EXPERIMENT-13` & `EXPERIMENT-14` JavaFX) require their respective display server, JDBC driver, or JavaFX modules at runtime.
 
@@ -66,7 +67,7 @@ OOPS-LAB-EXERCISES/
 │   ├── Main.java
 │   └── README.md
 ├── ...
-├── EXPERIMENT-14/
+├── EXPERIMENT-15/
 │   ├── Main.java
 │   └── README.md
 ├── Dockerfile
