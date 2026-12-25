@@ -1,72 +1,72 @@
-# Java Programming Practice
+# OOPS LAB EXERCISES
 
-A collection of Java programming questions and solutions with original testcase output screenshots and Docker-based execution support.
+A collection of Java programming experiments and solutions with original testcase output screenshots and Docker-based execution support.
 
 ## Overview
 
 - **Programming Language:** Java
 - **Java Version:** 21
-- **Docker Support:** Single reusable Java 21 Docker image for all questions
-- **Total Programming Questions:** 14
+- **Docker Support:** Single reusable Java 21 Docker image for all experiments
+- **Total Experiments:** 14
 
-## Questions Index
+## Experiments Index
 
 | # | Program Title | Documentation |
 | :--- | :--- | :--- |
-| 01 | Sum of 1 to N | [Question-01](./Question-01/README.md) |
-| 02 | Prime Number Checker and Range Finder | [Question-02](./Question-02/README.md) |
-| 03 | Fibonacci Series with Recursive Call Counter | [Question-03](./Question-03/README.md) |
-| 04 | Car Management System | [Question-04](./Question-04/README.md) |
-| 05 | Shape Area Calculator | [Question-05](./Question-05/README.md) |
-| 06 | Bank Account Operations | [Question-06](./Question-06/README.md) |
-| 07 | Division with Exception Handling | [Question-07](./Question-07/README.md) |
-| 08 | Multithreaded Race Simulation | [Question-08](./Question-08/README.md) |
-| 09 | Binary Tree Traversals (DFS and BFS) | [Question-09](./Question-09/README.md) |
-| 10 | Swing Temperature Converter GUI | [Question-10](./Question-10/README.md) |
-| 11 | Java RMI Client-Server Task Processor | [Question-11](./Question-11/README.md) |
-| 12 | JDBC MySQL Student Records Query | [Question-12](./Question-12/README.md) |
-| 13 | JavaFX Media Player | [Question-13](./Question-13/README.md) |
-| 14 | JavaFX Real-Time Weather Data Visualizer | [Question-14](./Question-14/README.md) |
+| 1 | Sum of 1 to N | [EXPERIMENT 1](./EXPERIMENT-1/README.md) |
+| 2 | Prime Number Checker and Range Finder | [EXPERIMENT 2](./EXPERIMENT-2/README.md) |
+| 3 | Fibonacci Series with Recursive Call Counter | [EXPERIMENT 3](./EXPERIMENT-3/README.md) |
+| 4 | Car Management System | [EXPERIMENT 4](./EXPERIMENT-4/README.md) |
+| 5 | Shape Area Calculator | [EXPERIMENT 5](./EXPERIMENT-5/README.md) |
+| 6 | Bank Account Operations | [EXPERIMENT 6](./EXPERIMENT-6/README.md) |
+| 7 | Division with Exception Handling | [EXPERIMENT 7](./EXPERIMENT-7/README.md) |
+| 8 | Multithreaded Race Simulation | [EXPERIMENT 8](./EXPERIMENT-8/README.md) |
+| 9 | Binary Tree Traversals (DFS and BFS) | [EXPERIMENT 9](./EXPERIMENT-9/README.md) |
+| 10 | Swing Temperature Converter GUI | [EXPERIMENT 10](./EXPERIMENT-10/README.md) |
+| 11 | Java RMI Client-Server Task Processor | [EXPERIMENT 11](./EXPERIMENT-11/README.md) |
+| 12 | JDBC MySQL Student Records Query | [EXPERIMENT 12](./EXPERIMENT-12/README.md) |
+| 13 | JavaFX Media Player | [EXPERIMENT 13](./EXPERIMENT-13/README.md) |
+| 14 | JavaFX Real-Time Weather Data Visualizer | [EXPERIMENT 14](./EXPERIMENT-14/README.md) |
 
 ## Running Locally (Java 21)
 
-Navigate into any question folder, compile `Main.java`, and run `Main`:
+Navigate into any experiment folder, compile `Main.java`, and run `Main`:
 
 ```bash
-cd Question-01
+cd EXPERIMENT-1
 javac Main.java
 java Main
 ```
 
 ## Docker Setup
 
-The same Docker image can compile and execute every program in the repository without needing Java installed locally.
+The same Docker image can compile and execute every experiment in the repository without needing Java installed locally.
 
 ### Build the Docker Image
 
 ```bash
-docker build -t java-programming-practice .
+docker build -t oops-lab-exercises .
 ```
 
-### Execute a Program
+### Execute an Experiment
 
 ```bash
-docker run --rm -it java-programming-practice Question-01
+docker run --rm -it oops-lab-exercises EXPERIMENT-1
 ```
 
-Replace `Question-01` with the folder name of the program you want to execute (for example, `Question-02` through `Question-14`). If no argument is supplied, the container defaults to `Question-01`.
+Replace `EXPERIMENT-1` with the folder name of the experiment you want to execute (for example, `EXPERIMENT-2` through `EXPERIMENT-14`). If no argument is supplied, the container defaults to `EXPERIMENT-1`.
 
-> **Note:** GUI/external-dependency programs (`Question-10` Swing GUI, `Question-12` MySQL JDBC, `Question-13` & `Question-14` JavaFX) require their respective display server, JDBC driver, or JavaFX modules at runtime.
+> **Note:** GUI/external-dependency experiments (`EXPERIMENT-10` Swing GUI, `EXPERIMENT-12` MySQL JDBC, `EXPERIMENT-13` & `EXPERIMENT-14` JavaFX) require their respective display server, JDBC driver, or JavaFX modules at runtime.
 
 ## Repository Structure
 
 ```text
-Java-Programming-Practice/
-├── Question-01/
+OOPS-LAB-EXERCISES/
+├── EXPERIMENT-1/
 │   ├── Main.java
 │   └── README.md
 ├── ...
-├── Question-14/
+├── EXPERIMENT-14/
 │   ├── Main.java
 │   └── README.md
 ├── Dockerfile
